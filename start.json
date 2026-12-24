@@ -1,0 +1,6 @@
+{
+  "name": "Media Center",
+  "version": "1.0.0",
+  "parameter": "menu:https://anschhi.github.io/msx/menu.json",
+  "welcome": "none"
+}

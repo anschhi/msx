@@ -1,0 +1,57 @@
+{
+  "name": "Media Center",
+  "version": "1.0.0",
+  "headline": "Media Center",
+  "menu": [
+    {
+      "id": "lookmovie",
+      "label": "Lookmovie",
+      "data": {
+        "name": "Lookmovie",
+        "version": "1.0.0",
+        "type": "list",
+        "template": {
+          "type": "default",
+          "layout": "0,0,12,1",
+          "label": "Lookmovie",
+          "icon": "play"
+        },
+        "items": [
+          {
+            "id": "watch-now",
+            "type": "button",
+            "layout": "0,0,12,1",
+            "label": "Watch Now",
+            "icon": "play",
+            "action": "link:https://lookmovie2.to"
+          }
+        ]
+      }
+    },
+    {
+      "id": "effedupmovies",
+      "label": "EffedUpMovies",
+      "data": {
+        "name": "EffedUpMovies",
+        "version": "1.0.0",
+        "type": "list",
+        "template": {
+          "type": "default",
+          "layout": "0,0,12,1",
+          "label": "EffedUpMovies",
+          "icon": "play"
+        },
+        "items": [
+          {
+            "id": "watch-now",
+            "type": "button",
+            "layout": "0,0,12,1",
+            "label": "Watch Now",
+            "icon": "play",
+            "action": "link:https://www.effedupmovies.com"
+          }
+        ]
+      }
+    }
+  ]
+}
