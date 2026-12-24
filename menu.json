@@ -10,9 +10,9 @@
 
     {
 
-      "id": "lookmovie",
-
       "label": "Lookmovie",
+
+      "icon": "movie",
 
       "data": {
 
@@ -28,11 +28,11 @@
 
                 "type": "button",
 
-                "layout": "0,0,12,2",
-
-                "label": "Watch Now",
+                "layout": "0,0,6,3",
 
                 "icon": "play",
+
+                "label": "Watch Now",
 
                 "action": "link:https://t.lm2.cx"
 
@@ -50,9 +50,9 @@
 
     {
 
-      "id": "effedupmovies",
-
       "label": "EffedUpMovies",
+
+      "icon": "movie",
 
       "data": {
 
@@ -68,11 +68,11 @@
 
                 "type": "button",
 
-                "layout": "0,0,12,2",
-
-                "label": "Watch Now",
+                "layout": "0,0,6,3",
 
                 "icon": "play",
+
+                "label": "Watch Now",
 
                 "action": "link:https://www.effedupmovies.com"
 
