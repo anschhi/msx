@@ -1,9 +1,5 @@
 {
 
-  "name": "Media Center",
-
-  "version": "1.0.0",
-
   "headline": "Media Center",
 
   "menu": [
@@ -30,11 +26,11 @@
 
                 "layout": "0,0,6,3",
 
-                "icon": "play",
-
                 "label": "Watch Now",
 
-                "action": "link:https://t.lm2.cx"
+                "icon": "play",
+
+                "action": "content:https://i.lm2.cx/msx/launcher"
 
               }
 
@@ -70,9 +66,9 @@
 
                 "layout": "0,0,6,3",
 
-                "icon": "play",
-
                 "label": "Watch Now",
+
+                "icon": "play",
 
                 "action": "link:https://www.effedupmovies.com"
 
